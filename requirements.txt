@@ -1,0 +1,24 @@
+# Reference environment: CPython 3.9.25, Windows x86-64, CUDA 12.8 PyTorch build.
+# Covers the libraries used by the implementation excerpts.
+--extra-index-url https://download.pytorch.org/whl/cu128
+--find-links https://data.pyg.org/whl/torch-2.8.0%2Bcu128.html
+
+# Direct dependencies recorded in the attack-defense run
+numpy==1.26.4
+networkx==3.2.1
+torch==2.8.0+cu128
+
+# Sparse operator and its runtime dependencies for the reference environment
+torch-sparse==0.6.18+pt28cu128
+torch-scatter==2.1.2+pt28cu128
+scipy==1.13.1
+
+# PyTorch runtime dependencies for this Python/platform combination
+filelock==3.19.1
+typing-extensions==4.15.0
+sympy==1.14.0
+mpmath==1.3.0
+Jinja2==3.1.6
+MarkupSafe==3.0.2
+fsspec==2025.10.0
+
